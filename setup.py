@@ -13,6 +13,11 @@ It targets the T4 (Turing, sm_75) and supports fp16 + fp32 only.
 from setuptools import setup
 from torch.utils.cpp_extension import BuildExtension, CUDAExtension
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 setup(
     name="flash_attn_cuda",
     ext_modules=[
